@@ -1,0 +1,177 @@
+:root {
+    --arkheus-bg: #12141a;    
+    --arkheus-card: #1f222b;    
+    --arkheus-gold: #f1c40f;     
+    --arkheus-silver: #c0c0c0;   
+    --arkheus-text: #f5f5f5;     
+    --arkheus-muted: #b0b3c0;    
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #202431 0, #050608 60%, #000 100%);
+    color: var(--arkheus-text);
+    line-height: 1.5;
+}
+
+header {
+    padding: 1.5rem 1rem 0.5rem;
+}
+
+.container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.brand-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: rgba(10, 10, 15, 0.9);
+    border: 1px solid rgba(241, 196, 15, 0.4);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65);
+}
+
+.brand-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+.brand-text h1 {
+    font-size: 1.5rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.brand-text p {
+    font-size: 0.9rem;
+    color: var(--arkheus-muted);
+}
+
+main {
+    padding: 1rem 0 2.5rem;
+}
+
+.section-title {
+    margin-bottom: 1rem;
+    color: var(--arkheus-gold);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+}
+
+.subtitle {
+    color: var(--arkheus-muted);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.member-card {
+    background: var(--arkheus-card);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(192, 192, 192, 0.25);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+}
+
+.member-photo {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    max-height: 360px;
+}
+
+.member-info {
+    padding: 1rem 1.1rem 1.25rem;
+}
+
+.member-name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.member-role {
+    font-size: 0.9rem;
+    color: var(--arkheus-silver);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.contact-card {
+    background: linear-gradient(135deg, #1f222b, #111319);
+    border-radius: 16px;
+    padding: 1.5rem 1.25rem;
+    border: 1px solid rgba(241, 196, 15, 0.45);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.75);
+}
+
+.contact-card p {
+    margin-bottom: 0.75rem;
+}
+
+.contact-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--arkheus-muted);
+}
+
+.contact-value {
+    font-size: 1.05rem;
+}
+
+.contact-highlight {
+    color: var(--arkheus-gold);
+    font-weight: 600;
+}
+
+a {
+    color: var(--arkheus-gold);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    border-top: 1px solid rgba(192, 192, 192, 0.22);
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--arkheus-muted);
+    background: rgba(5, 6, 10, 0.9);
+}
+
+@media (max-width: 600px) {
+    .brand-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
